@@ -4,6 +4,10 @@
 
 The small screen on the A-pillar of the Sanax Volvo FH2022 can show the load on each axle. This optional plug-in fills in the dashes at the bottom of the screen. You can use the dashboard, maps, camera mirrors and trip pages without it.
 
+[Watch the 56-second demo](https://youtu.be/xcEj3oNwvkg) · At 0:25 you can see the same B-double empty and carrying 24 t. At 0:41 the truck brakes and the load shifts forward.
+
+**Multi-trailer fix** · The first trailer now has a complete outline. The LCD stays on the load page when you couple up and drops both trailers when you unhitch the pair. Already installed? Close ETS2, back up the old DLL outside the game folder and replace it with the new one. Your save and Workshop subscription stay as they are.
+
 **ETS2 1.62 · Windows x64 · DirectX 11**  
 Tested on 1.62.4.2s with Sanax FH2022 Premium 1.15.2P. The LCD uses the stock Volvo FH6 vehicle content (`dlc_volvo_fh_2024`). Keep that enabled.
 
@@ -23,6 +27,10 @@ If the numbers stay blank, check `[WorkRemote]` in `Documents\Euro Truck Simulat
 
 这只插件给 Sanax 沃尔沃 FH2022 的 A 柱遥控器补上逐轴载荷。只用仪表、中控、导航和电子后视镜，可以直接订阅工坊版。
 
+[看 56 秒实录](https://youtu.be/xcEj3oNwvkg) · 第 25 秒对照同一组双挂车空载和装货 24 吨时的读数，第 41 秒开始制动。
+
+**双挂显示修复** · 车头后的第一节车厢已完整封口。挂接时轴荷页不再闪回，整组脱挂后屏幕只留车头。已安装旧版的玩家退出游戏，把原 DLL 备份到游戏目录外，再用新版替换即可。无需改存档或重新订阅。
+
 **欧卡 2 1.62 · Windows 64 位 · DirectX 11**  
 实测为 1.62.4.2s 和 Sanax FH2022 Premium 1.15.2P。LCD 配件跟随原厂沃尔沃 FH6 车辆内容（`dlc_volvo_fh_2024`）加载，请保持启用。
 
@@ -39,7 +47,7 @@ If the numbers stay blank, check `[WorkRemote]` in `Documents\Euro Truck Simulat
 ## SHA-256
 
 `ASJS-WorkRemote-1.62.zip`  
-`e2ac830a0750010fcba118fe8a37fd3c53b625036134e677b739cfee45aad7b9`
+`059333685fa7f462e5ea6e51bf3806cf8a5f92dba6e7b6e5bc6b254be05324aa`
 
 `ASJS_WorkRemote.dll`  
-`fdaae0a19c6991de6cc664daeba9e9c2a5969568d0afcab2342884d2bc9ea3df`
+`25455005e83bf303bcc2ae966e04d36f8e523cbd3981274ded349d2d347b4656`
