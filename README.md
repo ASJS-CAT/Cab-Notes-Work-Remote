@@ -2,52 +2,64 @@
 
 [Download ASJS-WorkRemote-1.62.zip](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/download/ets2-1.62/ASJS-WorkRemote-1.62.zip) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865984512) · [简体中文](#简体中文)
 
-The small screen on the A-pillar of the Sanax Volvo FH2022 can show the load on each axle. This optional plug-in fills in the dashes at the bottom of the screen. You can use the dashboard, maps, camera mirrors and trip pages without it.
+**SCS Volvo FH Classic, FH4, FH5, FH6 and 9700 DD** now show individual axle loads with Cab Notes 1.1.6. You do not need the Sanax truck for any of these vehicles. The same plug-in still supports **Sanax FH2022**.
 
-[Watch the 56-second demo](https://youtu.be/xcEj3oNwvkg) · At 0:25 you can see the same B-double empty and carrying 24 t. At 0:41 the truck brakes and the load shifts forward.
+[Watch the 56-second FH2022 demo](https://youtu.be/xcEj3oNwvkg) · Compare the empty B-double with 24 t of cargo at 0:25. At 0:41, braking shifts load to the front axle.
 
-**Multi-trailer fix** · The first trailer now has a complete outline. The LCD stays on the load page when you couple up and drops both trailers when you unhitch the pair. Already installed? Close ETS2, back up the old DLL outside the game folder and replace it with the new one. Your save and Workshop subscription stay as they are.
+ETS2 1.62 · Windows x64 · DirectX 11
 
-**ETS2 1.62 · Windows x64 · DirectX 11**  
-Tested on 1.62.4.2s with Sanax FH2022 Premium 1.15.2P. The LCD uses the stock Volvo FH6 vehicle content (`dlc_volvo_fh_2024`). Keep that enabled.
+The axle figures run from front to rear. The plug-in adds those figures to the LCD. Suspension load, voltage, the main dashboard and the centre display work without it.
 
-1. Enable [Cab Notes](https://steamcommunity.com/sharedfiles/filedetails/?id=3865984512) above the Sanax truck in Mod Manager, then close ETS2.
-2. Download **ASJS-WorkRemote-1.62.zip** from [Releases](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/tag/ets2-1.62) and extract it. GitHub's **Source code** archives contain the documentation only.
-3. In Steam, right-click Euro Truck Simulator 2 → **Manage → Browse local files**. Open `bin\win_x64\plugins`. Create the `plugins` folder if needed.
-4. Copy **ASJS_WorkRemote.dll** and **ASJS_WorkRemote.NOTICES.txt** from the extracted `plugins` folder into that directory. Keep just one copy. The DLL belongs in `bin\win_x64\plugins\ASJS_WorkRemote.dll`.
-5. Start the game in DirectX 11. In the FH2022, fit **Volvo Work Remote**, then **Work Remote | LCD** under interior accessories. Switch on the ignition.
+### Choose a screen in Interior Accessories
 
-Park on level ground and let the suspension settle. The figures run from front to rear in metric tonnes. Lift a tag axle and its reading should fall to zero. The plug-in sums the simulated suspension forces at the wheels, so braking and slopes affect the reading. The data channel is undocumented and may change in future versions of ETS2.
+- SCS Volvo FH Classic, FH4, FH5, FH6 and 9700 DD. Look for the new Work Remote point on the left side window. If the conventional mirror already has a remote, choose the factory remote load display. Otherwise choose a standard or extended bracket. The remote sits beside the driver's A-pillar. The air vent and windscreen GPS slots remain available. No Sanax truck is needed. At some seat positions the remote may obscure the portable GPS, especially on the FH Classic and FH6 with camera mirrors.
+- Sanax FH2022. Fit Volvo Work Remote, then Work Remote | LCD. Keep the SCS FH6 content enabled for this variant.
 
-If the numbers stay blank, check `[WorkRemote]` in `Documents\Euro Truck Simulator 2\game.log.txt` before restarting. Look for `Identified matching Work Remote LCD` and `Live suspension forces available`. To remove the plug-in, close the game and move the two files out of `plugins`.
+### Install or update
+
+1. Subscribe to Cab Notes in the ETS2 Workshop. Put it above the truck and other dashboard mods. Close the game before changing plug-in files.
+2. In Steam, right-click Euro Truck Simulator 2 → Manage → Browse local files. Open `bin\win_x64\plugins`. Create the plugins folder if needed.
+3. Back up any earlier ASJS_WorkRemote.dll outside the game folder. Copy ASJS_WorkRemote.dll and ASJS_WorkRemote.NOTICES.txt from this ZIP's plugins folder into `bin\win_x64\plugins`. Keep only one copy of the DLL there. Steam only updates the Workshop files.
+4. Launch in DirectX 11, fit the matching screen and switch on the ignition. Allow a few seconds for the suspension to settle.
+
+The plug-in sums simulated wheel suspension forces for each axle and converts them to metric tonnes. Braking, gradients and lift axles affect readings. Values are rounded separately. The screen supports 2 to 4 axles on the truck, plus up to two connected trailers with up to four axles each. The 9700 DD has a three-axle coach display. The force channel is undocumented and can change after a game update.
+
+It uses the SCS telemetry interface and updates marked LCD textures in Direct3D 11. Use only where third-party plug-ins are permitted. It does not provide a real-world weighing certificate.
+
+If you see dashes, check Documents\Euro Truck Simulator 2\game.log.txt for [WorkRemote] before the next launch. “Identified matching Work Remote LCD” confirms screen detection and “Live suspension forces available” confirms the feed. To remove the plug-in, exit the game and move both files out of plugins. To disable Cab Notes too, first remove the add-on or LCD and refit the original mirrors, then save separately.
 
 ## 简体中文
 
-[下载逐轴载荷插件 ASJS-WorkRemote-1.62.zip](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/download/ets2-1.62/ASJS-WorkRemote-1.62.zip)
+[下载 ASJS-WorkRemote-1.62.zip](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/download/ets2-1.62/ASJS-WorkRemote-1.62.zip) · [创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3865984512) · [56 秒 FH2022 实录](https://youtu.be/xcEj3oNwvkg)
 
-这只插件给 Sanax 沃尔沃 FH2022 的 A 柱遥控器补上逐轴载荷。只用仪表、中控、导航和电子后视镜，可以直接订阅工坊版。
+原厂沃尔沃 FH Classic、FH4、FH5、FH6 和 9700 DD 都能用 Cab Notes 1.1.6 显示逐轴吨数。开这些车不用另外安装 Sanax FH2022。原有的 Sanax FH2022 遥控器继续支持。视频 0:25 可看空载和装货 24 吨的对比，0:41 可看制动时的载荷转移。
 
-[看 56 秒实录](https://youtu.be/xcEj3oNwvkg) · 第 25 秒对照同一组双挂车空载和装货 24 吨时的读数，第 41 秒开始制动。
+欧卡 2 1.62 · Windows 64 位 · DirectX 11
 
-**双挂显示修复** · 车头后的第一节车厢已完整封口。挂接时轴荷页不再闪回，整组脱挂后屏幕只留车头。已安装旧版的玩家退出游戏，把原 DLL 备份到游戏目录外，再用新版替换即可。无需改存档或重新订阅。
+屏幕底部从左到右对应从前到后的各根车轴。插件补上每根轴的吨数。只看悬架载荷、电压、仪表和中控，无需安装插件。
 
-**欧卡 2 1.62 · Windows 64 位 · DirectX 11**  
-实测为 1.62.4.2s 和 Sanax FH2022 Premium 1.15.2P。LCD 配件跟随原厂沃尔沃 FH6 车辆内容（`dlc_volvo_fh_2024`）加载，请保持启用。
+### 在内饰配件里选屏幕
 
-1. 订阅 [Cab Notes](https://steamcommunity.com/sharedfiles/filedetails/?id=3865984512)，在模组管理器里把它排在 Sanax 车包上方，退出游戏。
-2. 下载并解压 **ASJS-WorkRemote-1.62.zip**。GitHub 自动生成的 **Source code** 压缩包里只有说明。
-3. 在 Steam 库里右键欧卡 2 → **管理 → 浏览本地文件**。打开 `bin\win_x64\plugins`，没有 `plugins` 就新建。
-4. 把解压后 `plugins` 里的 **ASJS_WorkRemote.dll** 和 **ASJS_WorkRemote.NOTICES.txt** 复制进去。装好后路径应为 `bin\win_x64\plugins\ASJS_WorkRemote.dll`，不要多套一层目录，也不要放进文档里的 mod。
-5. 用 DirectX 11 启动游戏。进 FH2022 内饰改装，先装 **Volvo Work Remote**，再选 **Work Remote | LCD**，点火。
+- 原厂沃尔沃 FH Classic、FH4、FH5、FH6 和 9700 DD 都能单独用，不需要 Sanax 车包。点左侧车窗新增的遥控器载荷屏挂点。普通后视镜已带遥控器时，选“原车遥控器载荷屏”。没有遥控器时选普通或加长支架。遥控器装在驾驶员侧 A 柱，出风口饰品和挡风玻璃导航仍可保留。受座椅视角影响，FH Classic 和摄像头后视镜版 FH6 的遥控器可能挡住便携导航。
+- Sanax FH2022 先装 Volvo Work Remote，再选 Work Remote | LCD。此车型需保留原厂 FH6 车辆内容。
 
-在平地等悬架稳定后，从前往后读各轴吨数。抬起可提升轴，读数应回到零。数值由每个车轮的仿真悬架力汇总，坡度和刹车都会影响读数。这个数据通道没有列在公开 SDK 里，升级游戏后需要重新验证。
+### 安装或更新
 
-如果依然是横线，重开游戏前请在 `文档\Euro Truck Simulator 2\game.log.txt` 搜索 `[WorkRemote]`。看到 `Identified matching Work Remote LCD` 表示识别到了屏幕，`Live suspension forces available` 表示收到了数据。卸载时退出游戏，移出这两个文件即可。
+1. 在欧卡 2 创意工坊订阅 Cab Notes，把它排在车包和其他仪表模组上方。替换插件前退出游戏。
+2. Steam 库右键欧卡 2 → 管理 → 浏览本地文件。打开 `bin\win_x64\plugins`，没有 plugins 文件夹就新建一个。
+3. 旧版 DLL 请先备份到游戏目录外。把压缩包内 plugins 里的 ASJS_WorkRemote.dll 和 ASJS_WorkRemote.NOTICES.txt 复制到 `bin\win_x64\plugins`。目录内只保留一份 DLL。Steam 不会自动更新插件。
+4. 用 DirectX 11 启动游戏，装上对应屏幕，点火后等几秒，让悬架稳定。
+
+读数按游戏内车轮的悬架力逐轴汇总并换算为吨。制动、坡度和提升轴都会影响读数，各项分别取整到 0.1 吨。支持 2 至 4 轴车头与最多两节挂车，每节挂车不超过 4 轴。9700 DD 显示三轴客车图。悬架力通道未列入公开 SDK，游戏升级后可能变化。
+
+插件通过 SCS 遥测接口读取数据，更新 Direct3D 11 中带识别标记的遥控器画面。仅在允许第三方插件的环境使用。
+
+如果始终显示横线，在重新启动游戏前查看 文档\Euro Truck Simulator 2\game.log.txt，搜索 [WorkRemote]。Identified matching Work Remote LCD 表示已找到屏幕，Live suspension forces available 表示已接入数据。卸载插件时，退出游戏后移出两个插件文件即可。如果还想停用 Cab Notes，先拆掉遥控器配件或 LCD，换回原车后视镜并另存进度。
 
 ## SHA-256
 
 `ASJS-WorkRemote-1.62.zip`  
-`059333685fa7f462e5ea6e51bf3806cf8a5f92dba6e7b6e5bc6b254be05324aa`
+`8585e6462826638394173b3c0cbc918cb84cbd2ccce9cc734aadfe0c9fc504d4`
 
 `ASJS_WorkRemote.dll`  
-`25455005e83bf303bcc2ae966e04d36f8e523cbd3981274ded349d2d347b4656`
+`e2b9ad05044bfba0c202d1fbe329f1bb79f9477bb622f9d3ba17d7fc2ed81b1b`
