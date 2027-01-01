@@ -2,11 +2,17 @@
 
 [Download ASJS-WorkRemote-1.62.zip](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/download/ets2-1.62/ASJS-WorkRemote-1.62.zip) · [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3865984512) · [简体中文](#简体中文)
 
-**Work Remote 1.1.7** adds the next stop, local timetable and passenger information to the **Volvo 9700 DD** centre display in Cab Notes. It also drives the axle readouts on the SCS Volvo FH Classic, FH4, FH5, FH6 and 9700 DD, and on the Sanax FH2022. The SCS vehicles work on their own.
+**Work Remote 1.1.9** adds the next stop, local timetable and passenger information to the **Volvo 9700 DD** centre display in Cab Notes. It also drives the axle readouts on the SCS Volvo FH Classic, FH4, FH5, FH6 and 9700 DD, and on the Sanax FH2022. The SCS vehicles work on their own.
 
 [Watch the 56-second FH2022 demo](https://youtu.be/xcEj3oNwvkg) · Compare the empty B-double with 24 t of cargo at 0:25. At 0:41, braking shifts load to the front axle.
 
 ETS2 1.62 · Windows x64 · DirectX 11
+
+### Which version loaded?
+
+With Cab Notes 1.1.9, turn on the ignition and check the remote or the 9700 DD Coach service page. **DLL** shows the version in use. **Recommended** is the version suggested by the mod. The amber **Update** hint uses that local value and works offline. If a display is incompatible, 1.1.9 skips that display. Other supported screens keep updating.
+
+The [previous 1.1.7 plug-in](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/download/ets2-1.62/ASJS-WorkRemote-1.62-v1.1.7.zip) still shows axle weights, timetables and passenger data. It cannot show its version on the LCD.
 
 ### Volvo 9700 DD · Coaches DLC
 
@@ -23,7 +29,7 @@ Read the axles from front to rear. The remote still shows suspension load and vo
 ### Choose a screen in Interior Accessories
 
 - SCS Volvo FH Classic, FH4, FH5, FH6 and 9700 DD. Look for the new Work Remote point on the left side window. If the conventional mirror already has a remote, choose the factory remote load display. Otherwise choose a standard or extended bracket. The remote sits beside the driver's A-pillar. The air vent and windscreen GPS slots remain available. No Sanax truck is needed. At some seat positions the remote may obscure the portable GPS, especially on the FH Classic and FH6 with camera mirrors.
-- Sanax FH2022. Fit Volvo Work Remote, then Work Remote | LCD. Keep the SCS FH6 content enabled for this variant.
+- Sanax FH2022. Fit Volvo Work Remote, then Work Remote LCD. Keep the SCS FH6 content enabled for this variant.
 
 ### Install or update
 
@@ -42,7 +48,7 @@ On a coach trip, “Received coach timetable” confirms the job data. If you se
 
 [下载 ASJS-WorkRemote-1.62.zip](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/download/ets2-1.62/ASJS-WorkRemote-1.62.zip) · [创意工坊](https://steamcommunity.com/sharedfiles/filedetails/?id=3865984512) · [56 秒 FH2022 实录](https://youtu.be/xcEj3oNwvkg)
 
-**Work Remote 1.1.7** 给 Cab Notes 的 **9700 DD 中控**加上下一站、当地班次时刻和乘客信息。原厂沃尔沃 FH Classic、FH4、FH5、FH6 和 9700 DD 都能显示逐轴吨数，开这些车无需另装 Sanax FH2022。原有的 Sanax FH2022 遥控器继续支持。视频 0:25 可看空载和装货 24 吨的对比，0:41 可看制动时的载荷转移。
+**Work Remote 1.1.9** 给 Cab Notes 的 **9700 DD 中控**加上下一站、当地班次时刻和乘客信息。原厂沃尔沃 FH Classic、FH4、FH5、FH6 和 9700 DD 都能显示逐轴吨数，开这些车无需另装 Sanax FH2022。原有的 Sanax FH2022 遥控器继续支持。视频 0:25 可看空载和装货 24 吨的对比，0:41 可看制动时的载荷转移。
 
 欧卡 2 1.62 · Windows 64 位 · DirectX 11
 
@@ -61,7 +67,13 @@ On a coach trip, “Received coach timetable” confirms the job data. If you se
 ### 在内饰配件里选屏幕
 
 - 原厂沃尔沃 FH Classic、FH4、FH5、FH6 和 9700 DD 都能单独用，不需要 Sanax 车包。点左侧车窗新增的遥控器载荷屏挂点。普通后视镜已带遥控器时，选“原车遥控器载荷屏”。没有遥控器时选普通或加长支架。遥控器装在驾驶员侧 A 柱，出风口饰品和挡风玻璃导航仍可保留。受座椅视角影响，FH Classic 和摄像头后视镜版 FH6 的遥控器可能挡住便携导航。
-- Sanax FH2022 先装 Volvo Work Remote，再选 Work Remote | LCD。此车型需保留原厂 FH6 车辆内容。
+- Sanax FH2022 先装 Volvo Work Remote，再选 Work Remote LCD。此车型需保留原厂 FH6 车辆内容。
+
+### 怎么确认装的是哪一版？
+
+配合 Cab Notes 1.1.9，点火后查看遥控器或 9700 DD 中控的班次页。**DLL** 后的数字是实际加载版本。**推荐**是模组建议使用的版本。插件低于推荐版本时会显示琥珀色的**更新**提示，检查过程不联网。1.1.9 遇到不兼容的屏幕会跳过该屏，其他兼容屏幕照常刷新。
+
+[历史版本 1.1.7](https://github.com/ASJS-CAT/Cab-Notes-Work-Remote/releases/download/ets2-1.62/ASJS-WorkRemote-1.62-v1.1.7.zip) 仍能显示逐轴载荷、班次和乘客数据，但不会显示已加载的版本号。
 
 ### 安装或更新
 
@@ -79,7 +91,7 @@ On a coach trip, “Received coach timetable” confirms the job data. If you se
 ## SHA-256
 
 `ASJS-WorkRemote-1.62.zip`  
-`ca91f0908a5fda31f114881397c0c2e1455eab90cf8ff355147168902f32b113`
+`1eaab8763cd3efdd26241a853b3bbf441882fc128680dd16bac4654d1b8243f4`
 
 `ASJS_WorkRemote.dll`  
-`f62444eedb336854f08ea26b0e858e9f981bc03acc4ad4344108e8760ae9040b`
+`1cc750ac45b175c4ca5080fbd96b1eb4540896953638c1f61b0f3f04fef6cd91`
